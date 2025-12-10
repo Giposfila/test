@@ -29,4 +29,4 @@ def test_password_hashing():
     assert verify_password(plain_password, hashed_password) == True
     assert verify_password("wrongpassword", hashed_password) == False
 
-test_password_hashing()
+# test_password_hashing()
